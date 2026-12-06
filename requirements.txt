@@ -1,0 +1,9 @@
+# Python deps for the AD lateral-movement AI assistant.
+# Installed into .venv (Python 3.12) by scripts/setup.sh.
+ollama>=0.3.0          # local LLM client (tool calling)
+networkx>=3.2          # attack-graph shortest paths
+impacket>=0.12.0       # GetUserSPNs.py, secretsdump.py, etc.
+bloodhound>=1.7.2      # bloodhound-python AD collector
+# netexec (nxc) is NOT on PyPI as a normal release -- it ships from git and
+# pins its own impacket, so setup.sh installs it in an isolated uv tool env
+# (see scripts/setup.sh), not here, to avoid dependency conflicts.

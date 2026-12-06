@@ -1,0 +1,36 @@
+# ============================================================================
+#  NU comite NICIODATĂ secrete, loot, modelul sau mediul local.
+# ============================================================================
+
+# --- Secrete / VPN (cheia privată WireGuard etc.) ---------------------------
+client.key
+client.pub
+*.key
+*.conf
+wg*.conf
+
+# --- Loot din laborator: credențiale, date AD colectate, loguri, wordlist ---
+data/
+*.zip
+
+# --- Binarul Ollama + modelul LLM (uriaș, se descarcă separat) --------------
+tools_bin/
+
+# --- Ghidul de build al laboratorului (poate conține chei/IP-uri VPN/VPS) ---
+*.pdf
+
+# --- Mediul Python / cache --------------------------------------------------
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# --- Node / build prezentare (dacă apare vreodată) --------------------------
+presentation/node_modules/
+presentation/package.json
+presentation/package-lock.json
+
+# --- Fișiere temporare editor / OS / LibreOffice ----------------------------
+.DS_Store
+*.swp
+.~lock.*#
