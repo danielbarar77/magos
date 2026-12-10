@@ -35,6 +35,8 @@ goal + state → model proposes ONE tool call → [y] operator approves → tool
 
 ## Setup
 
+Follow the guide to deploy the infrastructure `proxmox_goadlight.md`.
+
 The model and tool binaries are **not** in this repo (too large). Install them locally:
 
 ```bash
@@ -50,8 +52,6 @@ bash scripts/start-ollama.sh
 # 4. (optional) Let impacket resolve the lab domains without touching system DNS
 sudo bash scripts/lab-hosts.sh
 ```
-
-Place your own WireGuard config/keys **outside** the repo (they are git-ignored).
 
 ## Run
 
@@ -77,7 +77,7 @@ Every run is saved to `data/transcript.log`. Replay it at a readable pace — no
 .venv/bin/python -m agent.orchestrator --replay data/demo.log
 ```
 
-## MVP tools (what the agent can call)
+## Tools (what the agent can call)
 
 | Tool | Backed by | Purpose |
 |------|-----------|---------|
